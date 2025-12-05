@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Qazaq News - KZ Podcast</title>
+  <style>
+    body { margin: 0; padding: 0; font-family: Arial, sans-serif; background: #f4f4f9; display: flex; }
+    nav { width: 220px; height: 100vh; background:  #005fa3;; color: #fff; padding-top: 30px; position: fixed; left: 0; top: 0; }
+    nav h2 { text-align: center; margin-bottom: 20px; font-family: 'Georgia', serif; }
+    nav a { display: block; padding: 12px 20px; color: #e0e0e0; text-decoration: none; font-size: 18px; transition: 0.3s; }
+    nav a:hover, nav a.active { background: #3e2723; color: white; border-left: 5px solid #d7ccc8; }
+    .lang-switch { text-align: center; margin-bottom: 20px; font-weight: bold; }
+    .lang-switch span { cursor: pointer; color: #a1887f; padding: 0 5px; }
+    .lang-switch span.active { color: white; text-decoration: underline; }
+    main { margin-left: 220px; padding: 20px; width: 100%; }
+    section { background: white; padding: 20px; border-radius: 10px; box-shadow: 0 4px 10px rgba(0,0,0,0.1); margin-bottom: 25px; border-top: 5px solid #5D4037; }
+    footer { text-align: center; margin-top: 30px; padding: 15px; background: #5D4037; color: white; border-radius: 10px; }
+
+    .podcast-header {
+        background: linear-gradient(135deg, #8d6e63 0%, #5d4037 100%); 
+        color: white; padding: 20px; border-radius: 10px; display: flex; align-items: center; margin-bottom: 20px;
+    }
+    .podcast-icon { font-size: 50px; margin-right: 20px; }
+    
+    .audio-player { background: #efebe9; padding: 15px; border-radius: 30px; display: flex; align-items: center; margin: 20px 0; border: 1px solid #d7ccc8; }
+    .play-btn { width: 40px; height: 40px; background: #5D4037; color: white; border-radius: 50%; display: flex; justify-content: center; align-items: center; margin-right: 15px; cursor: pointer; }
+    .progress-bar { flex-grow: 1; height: 5px; background: #ccc; border-radius: 5px; }
+    .progress-fill { width: 30%; height: 100%; background: #5D4037; border-radius: 5px; }
+
+    .script-box { background: #fff8e1; padding: 20px; border-left: 5px solid #ffca28; margin-bottom: 20px; font-style: italic; }
+    .topic-card { border: 1px solid #eee; padding: 15px; margin-bottom: 10px; border-radius: 8px; }
+    .topic-title { font-weight: bold; color: #5D4037; margin-bottom: 5px; text-transform: uppercase; }
+    
+    .interview-block { background: #efebe9; padding: 15px; border-radius: 8px; margin: 20px 0; }
+  </style>
+</head>
+<body>
+  <nav>
+    <div class="lang-switch"><span class="active">KAZ</span> | <span>RUS</span></div>
+    <h2>Qazaq News</h2>
+    <a href="index.html">Бас бет</a>
+    <a href="news.html">Жаңалықтар</a>
+    <a href="podcast.html" class="active">KZ Подкаст</a>
+    <a href="contact.html">Байланыс</a>
+  </nav>
+
+  <main>
+    <section>
+      <div class="podcast-header">
+        <div class="podcast-icon">🎙️</div>
+        <div>
+            <h1 style="margin: 0;">"Бүгінгі Қазақстан"</h1>
+            <p style="margin: 5px 0;">Елдегі маңызды жаңалықтар мен сұхбат.</p>
+        </div>
+      </div>
+
+      <div class="audio-player">
+          <div class="play-btn">▶</div>
+          <div class="progress-bar"><div class="progress-fill"></div></div>
+          <span style="margin-left: 15px; color: #666;">14:30</span>
+      </div>
+
+      <hr>
+      <h2>Podcast Script</h2>
+
+      <div class="script-box">
+        «Сәлем, құрметті тыңдармандар! Бұл – <strong>«Бүгінгі Қазақстан»</strong> подкасты...»
+      </div>
+
+      <h3>📢 Жаңалықтар топтамасы</h3>
+      <div class="topic-card"><div class="topic-title">Саясат</div><p>Парламент жаңа заң жобасын қабылдады...</p></div>
+      <div class="topic-card"><div class="topic-title">Экономика</div><p>Ұлттық валюта тұрақтанып, инфляция төмендеуде...</p></div>
+      <div class="topic-card"><div class="topic-title">Қоғам</div><p>Биыл мектептерде жаңа бағдарламалар енгізілді...</p></div>
+      <div class="topic-card"><div class="topic-title">Спорт</div><p>Қазақстандық дзюдо командасы жүлделі орын алды...</p></div>
+      <div class="topic-card" style="border-left: 4px solid red; background-color: #fff5f5;">
+          <div class="topic-title" style="color: #cc0000;">⚠️ Ауа райы</div>
+          <p>Бүгін кейбір өңірлерде боран күтіледі...</p>
+      </div>
+
+      <h3>🎤 Сұхбат (Interview)</h3>
+      <div class="interview-block">
+          <p><strong>Жүргізуші:</strong> «Бүгін бізбен бірге Амангелді мырза.»</p>
+          <p>• Заң жобасы қоғамға қалай әсер етеді?</p>
+          <p>• Экономикалық тұрақтылық жөнінде ойыңыз?</p>
+          <p>• Жаңа білім бағдарламаларының әсері?</p>
+      </div>
+
+      <p style="text-align: center; font-weight: bold; margin-top: 30px;">
+        «Бұл – бүгінгі подкаст. Сау болыңыздар!»
+      </p>
+
+    </section>
+    <footer>© 2025 Qazaq News. All rights reserved.</footer>
+  </main>
+</body>
+</html>

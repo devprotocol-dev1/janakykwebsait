@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Qazaq News - Home</title>
+  <style>
+
+    body { margin: 0; padding: 0; font-family: Arial, sans-serif; background: #f4f4f9; display: flex; }
+    
+
+    nav { width: 220px; height: 100vh; background:  #005fa3;; color: #fff; padding-top: 30px; position: fixed; left: 0; top: 0; }
+    nav h2 { text-align: center; margin-bottom: 20px; font-family: 'Georgia', serif; }
+
+    nav a { display: block; padding: 12px 20px; color: #e0e0e0; text-decoration: none; font-size: 18px; transition: 0.3s; }
+    nav a:hover, nav a.active { background: #3e2723; color: white; border-left: 5px solid #d7ccc8; }
+    .lang-switch { text-align: center; margin-bottom: 20px; font-weight: bold; }
+    .lang-switch span { cursor: pointer; color: #a1887f; padding: 0 5px; }
+    .lang-switch span.active { color: white; text-decoration: underline; }
+    main { margin-left: 220px; padding: 20px; width: 100%; }
+    section { background: white; padding: 20px; border-radius: 10px; box-shadow: 0 4px 10px rgba(0,0,0,0.1); margin-bottom: 25px; border-top: 5px solid #5D4037; }
+    
+    .alert-box { background-color: #fff3e0; border-left: 5px solid #ff9800; padding: 15px; margin-top: 15px; color: #5d4037; }
+    .alert-title { color: #e65100; font-weight: bold; font-size: 1.2em; }
+    
+    .image-place {
+        width: 100%;
+        height: 500px; 
+        background-color: #efebe9;
+        margin: 10px 0;
+        overflow: hidden; 
+        border-radius: 5px;
+      }
+      .image-place img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover; 
+        display: block;
+      }
+
+    footer { text-align: center; margin-top: 30px; padding: 15px; background: #5D4037; color: white; border-radius: 10px; }
+  </style>
+</head>
+<body>
+
+  <nav>
+    <div class="lang-switch">
+        <span class="active">KAZ</span> | <span>RUS</span>
+    </div>
+
+    <h2>Qazaq News</h2>
+    
+    <a href="index.html" class="active">Бас бет</a>
+    <a href="news.html">Жаңалықтар</a>
+    <a href="podcast.html">KZ Подкаст</a>
+    <a href="contact.html">Байланыс</a>
+  </nav>
+
+  <main>
+    <section>
+      <h1>Бас бет</h1>
+      <p>Qazaq News ақпараттық порталына қош келдіңіз!</p>
+      
+      <div class="alert-box">
+          <div class="alert-title">⚠️ Назар аударыңыз!</div>
+          <p>Ауа райы күрт өзгереді: боран күтіледі, жел күшейіп, температура төмендейді. Жолға шығатындар сақ болсын!</p>
+      </div>
+
+      <div class="image-place">
+          <img src="img/news2.jpg" alt="">
+      </div>
+
+       <div class="image-place">
+          <img src="img/news4.jpg" alt="">
+      </div>
+
+    </section>
+
+    <footer>
+      © 2025 Qazaq News. All rights reserved.
+    </footer>
+  </main>
+</body>
+</html>

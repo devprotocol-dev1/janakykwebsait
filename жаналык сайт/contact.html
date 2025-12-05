@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Qazaq News - Contact</title>
+  <style>
+    body { margin: 0; padding: 0; font-family: Arial, sans-serif; background: #f4f4f9; display: flex; }
+    nav { width: 220px; height: 100vh; background:  #005fa3;; color: #fff; padding-top: 30px; position: fixed; left: 0; top: 0; }
+    nav h2 { text-align: center; margin-bottom: 20px; font-family: 'Georgia', serif; }
+    nav a { display: block; padding: 12px 20px; color: #e0e0e0; text-decoration: none; font-size: 18px; transition: 0.3s; }
+    nav a:hover, nav a.active { background: #3e2723; color: white; border-left: 5px solid #d7ccc8; }
+    .lang-switch { text-align: center; margin-bottom: 20px; font-weight: bold; }
+    .lang-switch span { cursor: pointer; color: #a1887f; padding: 0 5px; }
+    .lang-switch span.active { color: white; text-decoration: underline; }
+    main { margin-left: 220px; padding: 20px; width: 100%; }
+    section { background: white; padding: 20px; border-radius: 10px; box-shadow: 0 4px 10px rgba(0,0,0,0.1); margin-bottom: 25px; border-top: 5px solid #5D4037; }
+    footer { text-align: center; margin-top: 30px; padding: 15px; background: #5D4037; color: white; border-radius: 10px; }
+    .contact-info { margin-bottom: 30px; line-height: 1.6; }
+    form { display: flex; flex-direction: column; max-width: 500px; }
+    label { margin-top: 10px; font-weight: bold; color: #3e2723; }
+    input, textarea { padding: 10px; margin-top: 5px; border: 1px solid #a1887f; border-radius: 5px; font-size: 16px; }
+    button { margin-top: 20px; padding: 10px; background: #5D4037; color: white; border: none; cursor: pointer; font-size: 18px; border-radius: 5px; }
+    button:hover { background: #3e2723; }
+  </style>
+</head>
+<body>
+  <nav>
+    <div class="lang-switch"><span class="active">KAZ</span> | <span>RUS</span></div>
+    <h2>Qazaq News</h2>
+    <a href="index.html">Бас бет</a>
+    <a href="news.html">Жаңалықтар</a>
+    <a href="podcast.html">KZ Подкаст</a>
+    <a href="contact.html" class="active">Байланыс</a>
+  </nav>
+
+  <main>
+    <section>
+      <h1>Байланыс</h1>
+      
+      <div class="contact-info">
+        <p><strong>Address:</strong> Қазақстан, Астана қ., Мәңгілік Ел даңғылы, 55.</p>
+        <p><strong>Phone:</strong> +7 (7172) 12-34-56</p>
+        <p><strong>Email:</strong> info@qazaqnews.kz</p>
+      </div>
+
+      <hr>
+
+      <h3>Хабарлама Жіберу</h3>
+      <form action="#" method="post">
+        <label for="name">Аты:</label>
+        <input type="text" id="name" placeholder="Name Surname">
+
+        <label for="email">Email:</label>
+        <input type="email" id="email" placeholder="post@example.com">
+
+        <label for="message">Хабарлама:</label>
+        <textarea id="message" rows="5" placeholder="Your text here..."></textarea>
+
+        <button type="submit">Жіберу</button>
+      </form>
+    </section>
+    <footer>© 2025 Qazaq News. All rights reserved.</footer>
+  </main>
+</body>
+</html>

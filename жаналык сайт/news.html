@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Qazaq News - News</title>
+    <style>
+      body {
+        margin: 0;
+        padding: 0;
+        font-family: Arial, sans-serif;
+        background: #f4f4f9;
+        display: flex;
+      }
+      nav {
+        width: 220px;
+        height: 100vh;
+        background: #005fa3;
+        color: #fff;
+        padding-top: 30px;
+        position: fixed;
+        left: 0;
+        top: 0;
+      }
+      nav h2 {
+        text-align: center;
+        margin-bottom: 20px;
+        font-family: "Georgia", serif;
+      }
+      nav a {
+        display: block;
+        padding: 12px 20px;
+        color: #e0e0e0;
+        text-decoration: none;
+        font-size: 18px;
+        transition: 0.3s;
+      }
+      nav a:hover,
+      nav a.active {
+        background: #3e2723;
+        color: white;
+        border-left: 5px solid #d7ccc8;
+      }
+      .lang-switch {
+        text-align: center;
+        margin-bottom: 20px;
+        font-weight: bold;
+      }
+      .lang-switch span {
+        cursor: pointer;
+        color: #a1887f;
+        padding: 0 5px;
+      }
+      .lang-switch span.active {
+        color: white;
+        text-decoration: underline;
+      }
+      main {
+        margin-left: 220px;
+        padding: 20px;
+        width: 100%;
+      }
+      section {
+        background: white;
+        padding: 20px;
+        border-radius: 10px;
+        box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+        margin-bottom: 25px;
+        border-top: 5px solid #5d4037;
+      }
+      footer {
+        text-align: center;
+        margin-top: 30px;
+        padding: 15px;
+        background: #5d4037;
+        color: white;
+        border-radius: 10px;
+      }
+      .news-item {
+        border-bottom: 1px solid #eee;
+        padding-bottom: 20px;
+        margin-bottom: 20px;
+      }
+      .news-item h3 {
+        color: #3e2723;
+        margin-top: 0;
+      }
+      .news-date {
+        color: #8d6e63;
+        font-size: 0.9em;
+        margin-bottom: 10px;
+        display: block;
+      }
+      /* Осы бөлікті тауып, жаңадан осылай жазыңыз */
+      .image-place {
+        width: 100%;
+        height: 500px; /* Биіктігін белгілейміз */
+        background-color: #efebe9;
+        margin: 10px 0;
+        overflow: hidden; /* Рамкадан шыққан жерін кесіп тастайды */
+        border-radius: 5px;
+      }
+      .image-place img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover; /* Суретті рамкаға әдемілеп қиып орналастырады */
+        display: block;
+      }
+    </style>
+  </head>
+  <body>
+    <nav>
+      <div class="lang-switch">
+        <span class="active">KAZ</span> | <span>RUS</span>
+      </div>
+      <h2>Qazaq News</h2>
+      <a href="index.html">Бас бет</a>
+      <a href="news.html" class="active">Жаңалықтар</a>
+      <a href="podcast.html">KZ Подкаст</a>
+      <a href="contact.html">Байланыс</a>
+    </nav>
+
+    <main>
+      <section>
+        <h1>Last News</h1>
+
+        <article class="news-item">
+          <h3>
+            Шымкентте 26 жастағы келіншекті азаптап өлтіріп, мәйітін қоқысқа
+            тастаған оқушыға үкім шықты, 11-сынып оқушысы 7 жыл 6 айға бас
+            бостандығынан айырылды. Бұған дейін айыптау актісін оқығанда
+            прокурор қанды қылмысты жасаған соң оқушы өлі денені зорлағанын да
+            жариялаған еді. Алайда сот жігітке тағылған бұл айыпты дәлелсіз деп
+            танып, алып тастапты. Осылайша мәйітті қорлау бабы жойылып, 17
+            жастағы жігіт адам өлтіру және ұрлау баптары бойынша ғана кінәлі деп
+            танылды.
+          </h3>
+          <span class="news-date">Today, 14:30</span>
+          <div class="image-place">
+            <img src="img/news1.jpg" alt="Сот залынан көрініс" />
+          </div>
+          <p>
+            Сот үкімімен жасөспірім кінәлі деп танылып, жазаға тартылды. Оқиға
+            қоғамда үлкен резонанс тудырды.
+          </p>
+        </article>
+        <article class="news-item">
+          <h3>
+            TikTok, Instagram, YouTube: Қазақстанда 16 жасқа толмаған балаларға
+            әлеуметтік желілерге тіркелуге тыйым салынбақ Онлайн платформалар
+            және онлайн жарнама туралы" заңға түзетулер жобасында "Балаларды
+            денсаулығы мен дамуына зиян ақпараттан қорғаудың ерекшеліктері" атты
+            жаңа 10-1-бап бар. Ұсынылып отырған ережеге сәйкес, 16 жасқа
+            толмаған пайдаланушыларды онлайн платформаларда тіркеуге тыйым
+            салынады. Құжатқа сәйкес, бастама балаларды зиян контенттен шектеу
+            және оларды онлайн қауіптерден қорғауға бағытталған.
+          </h3>
+          <span class="news-date">Today, 12:00</span>
+          <div class="image-place">
+            <img src="img/news6.jpg" alt="" />
+          </div>
+          <p>
+            Қытайлық инвесторлар Астана, Алматы және Шымкент қалаларында
+            зауыттар салады.
+          </p>
+        </article>
+
+        <article class="news-item">
+          <h3>
+            Енді концерт өткізу кезінде фонограмма пайдалануға тыйым салынады:
+            Тоқаев заңға қол қойды Мемлекет басшысы "Қазақстан Республикасының
+            кейбір заңнамалық актілеріне мәдениет, білім беру, отбасы және
+            мемлекеттік бақылау мәселелері бойынша өзгерістер мен толықтырулар
+            енгізу туралы" заңға қол қойды. Бұл туралы Ақордаға сілтеме жасаған
+          </h3>
+          <span class="news-date">Yesterday, 18:45</span>
+          <div class="image-place">
+            <img src="img/news5.jpg" alt="">
+          </div>
+          <p>
+            Депутаттар балалардың психикалық саулығын қорғау мақсатында жаңа заң
+            жобасын талқылауда.
+          </p>
+        </article>
+
+        <article class="news-item">
+          <h3>
+            Алматының Денсаулық сақтау басқармасы қызметін орындау кезінде жол апатынан 23 жастағы Жаңабаева Насиба Мұхтарқызы есімді фельдшер қаза тапқанын растады. Бұл туралы ақпарат Qazaq News агенттігі хабарлайды.
+Ведомствоның мәліметінше, ол жедел жәрдемде тек 4 ай ғана жұмыс істеген. Бірақ жауапты әрі жанашыр маман ретінде өзін көрсете білген.
+Ведомство оның қазасы қаланың медициналық қауымдастығы үшін үлкен қайғы екенін атап өтті.
+          </h3>
+          <span class="news-date">Yesterday, 10:15</span>
+          <div class="image-place">
+            <img src="img/news3.jpg" alt="">
+          </div>
+          <p>
+           "Жұмыс істегеніне 4 ай ғана болған": Алматыда жол апатынан қаза болған фельдшердің кім екені белгілі болды  
+          </p>
+        </article>
+      </section>
+      <footer>© 2025 Qazaq News. All rights reserved.</footer>
+    </main>
+  </body>
+</html>
